@@ -1,0 +1,239 @@
+{
+  "version": "0.1",
+  "skills": [
+    {
+      "name": "brainstorming",
+      "stage": "发现与计划",
+      "source": "https://github.com/obra/superpowers",
+      "install": "按仓库 README 为当前 AI 工具安装 Superpowers 插件；若只安装独立技能，先按上游文档检查互相依赖。",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "writing-plans",
+      "stage": "发现与计划",
+      "source": "https://github.com/obra/superpowers",
+      "install": "按仓库 README 为当前 AI 工具安装 Superpowers 插件；若只安装独立技能，先按上游文档检查互相依赖。",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "test-driven-development",
+      "stage": "发现与计划",
+      "source": "https://github.com/obra/superpowers",
+      "install": "按仓库 README 为当前 AI 工具安装 Superpowers 插件；若只安装独立技能，先按上游文档检查互相依赖。",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "systematic-debugging",
+      "stage": "发现与计划",
+      "source": "https://github.com/obra/superpowers",
+      "install": "按仓库 README 为当前 AI 工具安装 Superpowers 插件；若只安装独立技能，先按上游文档检查互相依赖。",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "verification-before-completion",
+      "stage": "发现与计划",
+      "source": "https://github.com/obra/superpowers",
+      "install": "按仓库 README 为当前 AI 工具安装 Superpowers 插件；若只安装独立技能，先按上游文档检查互相依赖。",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "grill-me",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "domain-modeling",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "to-questionnaire",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "wayfinder",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "research",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "prototype",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "grill-with-docs",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "to-spec",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "to-tickets",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "implement",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "code-review",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "wizard",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "triage",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "retro",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "handoff",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "teach",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "wait-what",
+      "stage": "发现、领域、评审、现场",
+      "source": "https://github.com/mattpocock/skills",
+      "install": "npx skills@latest add mattpocock/skills --skill=<技能名>  （逐项选择；按上游 setup-matt-pocock-skills 配置本地文件型 tracker，禁止自动建外部工单。）",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "interface-design",
+      "stage": "产品视觉",
+      "source": "https://github.com/Dammyjay93/interface-design",
+      "install": "npx skills@latest add Dammyjay93/interface-design --skill=interface-design",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "design-taste-frontend",
+      "stage": "营销视觉",
+      "source": "https://github.com/Leonxlnx/taste-skill",
+      "install": "npx skills@latest add Leonxlnx/taste-skill --skill=design-taste-frontend",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "emil-design-eng",
+      "stage": "交互细节",
+      "source": "https://github.com/emilkowalski/skills",
+      "install": "npx skills@latest add emilkowalski/skills --skill=emil-design-eng",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "impeccable",
+      "stage": "视觉精修",
+      "source": "https://github.com/pbakaus/impeccable",
+      "install": "按上游 README 为所用 Agent 安装 Impeccable（版本和入口随上游变动）。",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "web-design-guidelines",
+      "stage": "可访问性",
+      "source": "https://github.com/vercel-labs/agent-skills",
+      "install": "npx skills@latest add vercel-labs/agent-skills --skill=web-design-guidelines",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "last30days-cn",
+      "stage": "公开趋势研究",
+      "source": "https://github.com/Jesseovo/last30days-skill-cn",
+      "install": "遵循上游 README 的安装及数据源配置；明确授权范围，不默认开启任何需要登录的来源。",
+      "aliases": [],
+      "optional": true
+    },
+    {
+      "name": "frontend-prototype-prd",
+      "stage": "真实产品原型与 PRD",
+      "source": null,
+      "install": "私有能力，不随仓库分发。已有合法安装可使用；否则执行 FALLBACK.md 的独立原型与评审方案。",
+      "aliases": [
+        "pmprd"
+      ],
+      "optional": true
+    }
+  ]
+}
