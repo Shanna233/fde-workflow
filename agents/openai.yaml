@@ -1,0 +1,4 @@
+interface:
+  display_name: "FDE 交付工作流"
+  short_description: "从客户调研到交互原型、工程验证与现场交付，按当前阶段选用工具"
+  default_prompt: "用 $fde-workflow 判断项目当前阶段，完成本次交付并列出验证结果。"
